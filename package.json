@@ -26,7 +26,7 @@
     "@types/react-dom": "^18.3",
     "@typescript-eslint/eslint-plugin": "^7.2.0",
     "@typescript-eslint/parser": "^7.2.0",
-    "@vitejs/plugin-react": "^4.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
     "babel-plugin-react-compiler": "^19.0.0-beta-55955c9-20241229",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^9.1.0",
@@ -36,6 +36,6 @@
     "eslint-plugin-react-refresh": "^0.4.6",
     "prettier": "^3.2.5",
     "typescript": "^5.2.2",
-    "vite": "^5.2.0"
+    "vite": "^6.4.6"
   }
 }
